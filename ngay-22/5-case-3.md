@@ -1,33 +1,29 @@
-# 5 · Case study 3 (nếu có) — <!-- Điền tên case -->
-
-> Không làm case 3: xóa toàn bộ nội dung file này và chỉ để lại dòng `Không làm case 3.`
-
-> Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
+# 5 · Case study 3 — Tesla Autopilot: Điều tra NHTSA EA22002 và đợt thu hồi hơn 2 triệu xe (Recall 23V-838, 2023–2024)
 
 ## Brief Case
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Tesla, Inc. · Hệ thống hỗ trợ lái nâng cao **Autopilot** (kết hợp `Traffic-Aware Cruise Control` và `Autosteer`, xếp loại SAE Level 2 — tự động hóa từng phần dưới giám sát liên tục của tài xế) [1][2] |
+| 2. Thời gian, địa điểm / bối cảnh | Điều tra mở ngày 08/06/2022 (`EA22002`, nâng cấp từ `PE21020` tháng 08/2021), thu hồi `23V-838` nộp ngày 12/12/2023, đóng điều tra ngày 25/04/2024 (và mở tiếp `RQ24009`) · Hoa Kỳ · Toàn bộ xe Tesla trang bị Autopilot đời 2012–2023 [1][2][3] |
+| 3. AI được dùng để làm gì | `Autosteer` nhận diện vạch kẻ đường, phương tiện và vật cản lân cận để giữ làn tự động; kết hợp với kiểm soát tốc độ thích ứng (TACC) hỗ trợ đánh lái, tăng tốc và phanh trên đường dưới sự giám sát trực tiếp của người lái [1] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | Sau hàng loạt vụ xe Tesla bật Autopilot đâm vào xe cứu hộ đang dừng bên đường, NHTSA tiến hành điều tra 3 năm và kết luận cơ chế cảnh báo/kiểm soát độ tập trung tài xế của Autopilot quá yếu so với quyền điều khiển rộng của hệ thống — tạo ra "khoảng trống an toàn nghiêm trọng" khiến tài xế quá tin tưởng vào tự động hóa, mất tập trung và không kịp can thiệp. Ngày 12/12/2023, Tesla phải phát lệnh thu hồi lớn nhất lịch sử qua bản cập nhật phần mềm OTA (`Recall 23V-838`), nhưng tới tháng 04/2024 NHTSA phải mở tiếp điều tra `RQ24009` vì vẫn xuất hiện va chạm sau cập nhật và một số tính năng cảnh báo có thể bị người dùng tắt lại [1][2][3] |
+| 5. Số liệu có nguồn | Quy mô thu hồi: **2,031,220** xe (Model Y, X, S, 3 sản xuất tới 07/12/2023) [1][3]; NHTSA phân tích **956** vụ va chạm báo cáo tới ngày 30/08/2023, lọc ra **467** vụ thuộc diện điều tra trọng tâm (gồm **211** vụ đâm trực diện khi tài xế đủ thời gian xử lý, **111** vụ lệch đường do tài xế vô tình tắt Autosteer, và **145** vụ lệch đường trong điều kiện mặt đường trơn trượt) [1]; bảng tổng hợp sự cố ghi nhận **32** vụ gây thương tích (**54** người bị thương) và **13** vụ tai nạn chết người (**14** người tử vong) liên quan tới lỗi sử dụng sai có thể lường trước [1][3] |
+| 6. Nguồn | [1] *ODI Resume — Investigation EA22002 (Close Resume)* · National Highway Traffic Safety Administration (NHTSA) · 25/04/2024 · https://static.nhtsa.gov/odi/inv/2022/INCLA-EA22002-14498.pdf <br> [2] *Safety Recall Acknowledgement 23V-838 (Autopilot Controls Insufficient to Prevent Misuse)* · NHTSA · 12/12/2023 · https://static.nhtsa.gov/odi/rcl/2023/RCAK-23V838-3395.pdf <br> [3] *Tesla Autopilot feature was involved in 13 fatal crashes, US regulator says* · The Guardian · 26/04/2024 · https://www.theguardian.com/technology/2024/apr/26/tesla-autopilot-fatal-crash |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo hồ sơ đóng điều tra NHTSA EA22002 [1] và The Guardian [3]): Autopilot là hệ thống SAE Level 2 đòi hỏi người lái giám sát liên tục, nhưng thiết kế kiểm soát gắn kết tài xế yếu kết hợp quyền điều khiển rộng dẫn tới khoảng trống an toàn; NHTSA xác minh `467` vụ va chạm trọng tâm (trên `956` vụ xem xét), trong đó có `13` vụ chết người (`14` người tử vong) và `32` vụ gây thương tích (`54` người bị thương), buộc Tesla thu hồi `2,031,220` xe ở chiến dịch `23V-838`. **Nhận định của tôi:** ngay cả khi AI chỉ quảng bá là "hỗ trợ lái L2", cách đặt tên "Autopilot" (như NHTSA cũng lo ngại [3]) cùng thiết kế giữ làn mượt quá mức khiến người dùng tự nhiên rơi vào tâm lý phó mặc, nên lỗi UX/guardrail giám sát mới là nguyên nhân hệ thống chứ không chỉ đổ lỗi cho từng tài xế cá biệt. **Chưa có bằng chứng:** hiệu quả giảm tai nạn dài hạn của bản vá OTA `23V-838` và tỷ lệ người dùng tự tắt lại các cảnh báo bổ sung đang nằm trong cuộc điều tra tiếp theo `RQ24009` chưa công bố kết luận cuối [1][3]. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khi xe bật `Autopilot` chạy qua khu vực có xe cứu hộ đang dừng, vật cản tĩnh hoặc đường ướt trơn trượt: tài xế mất tập trung vì tin vào xe, hoặc vô tình làm tắt `Autosteer` mà hệ thống không cảnh báo đủ mạnh để tài xế giành lại quyền lái kịp thời [1] |
+| 2. Stakeholder bị ảnh hưởng | Tài xế và hành khách trên xe Tesla; lực lượng cứu hộ / cảnh sát dừng xe trên làn đường và người tham gia giao thông khác (**không sử dụng** sản phẩm Tesla); hãng Tesla |
+| 3. Failure mode | **Tin AI quá mức (Over reliance):** NHTSA nêu rõ *"Autopilot's weak driver engagement system was not appropriate for Autopilot's permissive operating capabilities"*, dẫn tới lạm dụng hệ thống và tên gọi "Autopilot" khiến người lái đặt niềm tin vượt quá năng lực L2 [1][3] · **Không chuyển người kịp lúc (Escalation failure):** cảnh báo nhắc giữ tay/chú ý không đủ nổi bật hoặc dễ bị bỏ qua trước khi đâm trực diện (`211` vụ) hay trệch làn (`111 + 145` vụ) [1] |
+| 4. Layer bắt đầu lỗi | **Giao diện (UX)** và **Safety system** (có căn cứ trực tiếp từ NHTSA EA22002 [1] và [3]): lớp *Giao diện (UX)* thiếu cảnh báo rõ rệt, gây nhầm lẫn chế độ ("mode confusion") khi vô tình tắt `Autosteer` (`111` vụ) và đặt tên sản phẩm dễ gây hiểu lầm; lớp *Safety system* thiếu ràng buộc giới hạn vùng vận hành (cho phép kích hoạt ở điều kiện đường trơn ngoài khuyến cáo — `145` vụ) và thiếu kiểm soát độ tập trung tài xế cưỡng bức. |
+| 5. Harm xảy ra là gì? | **Tài xế, hành khách & người tham gia giao thông / cứu hộ:** `14` người tử vong trong `13` vụ tai nạn và `54` người bị thương trong `32` vụ **(đã xảy ra)** [1]. **Chủ xe toàn quốc:** nguy cơ tai nạn kéo dài ngay cả sau bản vá OTA nếu cảnh báo có thể bị người dùng tắt tùy chọn **(nguy cơ đang điều tra ở RQ24009)** [1][3]. **Tesla:** thu hồi kỷ lục hơn `2,03` triệu xe, chi phí điều tra/kiện tụng và uy tín an toàn **(đã xảy ra)** [1][2][3]. |
+| 6. Harm lens | Injury (thương tích và tử vong) · Misconception / over-trust harm (hiểu nhầm năng lực công nghệ dẫn tới tai nạn) |
+| 7. Severity | **Nghiêm trọng** — Xác nhận trực tiếp **13** vụ tai nạn chết người (**14** người tử vong) và **32** vụ gây thương tích (**54** người bị thương) trong hồ sơ đóng EA22002 [1]. |
+| 8. Scale | Rất lớn ở quy mô phơi nhiễm sản phẩm: **2,031,220** xe bị thu hồi trên toàn nước Mỹ (`2012–2023`) [1][2]; trong đó **467** vụ va chạm được NHTSA xác minh thuộc nhóm điều tra (từ **956** vụ rà soát tới 30/08/2023) [1]. |
+| 9. Probability | `Chưa đủ dữ liệu để đánh giá` |
+| 10. Frequency | `Chưa đủ dữ liệu để đánh giá` |
+| 11. Vì sao? | Nguồn NHTSA EA22002 [1] và Recall 23V-838 [2] công bố đầy đủ tổng số xe thu hồi (`2,031,220`), tổng số vụ phân tích (`956` → `467`), số vụ thương tích (`32`/`54` người) và tử vong (`13`/`14` người) nên `Severity` và `Scale` có số liệu trực tiếp rất chắc chắn; tuy nhiên báo cáo không nêu tổng số dặm hay tổng số chuyến đi bật Autopilot để chia ra xác suất (`Probability`) trên mỗi chuyến hay tần suất theo ngày (`Frequency`). |
