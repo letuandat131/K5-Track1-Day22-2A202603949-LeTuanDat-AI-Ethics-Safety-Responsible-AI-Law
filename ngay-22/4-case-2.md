@@ -1,31 +1,29 @@
-# 4 · Case study 2 — <!-- Điền tên case -->
-
-> Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
+# 4 · Case study 2 — Robotaxi không người lái Cruise LLC kéo lê người đi bộ tại San Francisco & bị đình chỉ phép (2023)
 
 ## Brief Case
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Cruise LLC (công ty con xe tự lái của General Motors) · Dịch vụ robotaxi không người lái (driverless AV) vận hành thương mại 24/7 tại San Francisco |
+| 2. Thời gian, địa điểm / bối cảnh | Tối ngày 02/10/2023 tại ngã tư Market và Fifth, San Francisco, California, Mỹ · Bị California DMV đình chỉ phép ngày 24/10/2023 (chưa đầy 3 tháng sau khi nhận phép thương mại hóa từ CPUC) [1][2] |
+| 3. AI được dùng để làm gì | Hệ thống lái tự động (AV) không có tài xế an toàn trên xe tự nhận diện vật cản, phanh khẩn cấp, phát hiện va chạm và quyết định quy trình xử lý sau va chạm (như tấp lề tránh cản trở giao thông) [2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | Một xe do người lái đâm trúng người đi bộ và hất nạn nhân văng thẳng vào làn xe của robotaxi Cruise đang chạy tới. Xe Cruise phanh gấp nhưng vẫn cán lên và khiến nạn nhân mắc kẹt dưới gầm; sau khi dừng hẳn, phần mềm nhận diện va chạm vẫn kích hoạt động tác tự động **tấp vào lề đường**, kéo lê nạn nhân đang kẹt dưới gầm. Khi làm việc với California DMV ngày 03/10/2023, Cruise ban đầu chỉ chiếu đoạn video tới lúc xe dừng lần đầu và không tiết lộ chuyển động kéo lê sau đó mãi tới khi cơ quan liên bang (NHTSA) trao đổi và DMV yêu cầu nộp đủ băng vào ngày 13/10/2023; ngày 24/10/2023, California DMV đình chỉ ngay lập tức giấy phép triển khai và thử nghiệm không người lái của Cruise (làm vô hiệu quyền khai thác thương mại) và Cruise phải tạm dừng toàn bộ hoạt động xe không người lái tại San Francisco [1][2] |
+| 5. Số liệu có nguồn | **1** người đi bộ bị mắc kẹt dưới gầm xe sau va chạm ngày 02/10/2023 [2]; sau cú dừng đầu tiên, robotaxi Cruise đã tiếp tục di chuyển kéo lê nạn nhân khoảng **20 feet** (~6,1 m) và đạt tốc độ **7 mph** (~11 km/h) trước khi dừng hẳn [2]; ngày **13/10/2023** DMV mới nhận được bản video có phần kéo lê sau khi yêu cầu bổ sung [2]; trước đó sau một vụ va chạm với xe cứu hỏa làm **1** hành khách bị thương, DMV từng yêu cầu Cruise cắt giảm **50%** đội xe robotaxi đang chạy thử [2]; quyết định đình chỉ ngày **24/10/2023** căn cứ **4** điều khoản luật bang California (`13 CCR §228.20 (b)(6)`, `§228.20 (b)(3)`, `§227.42 (b)(5)`, `§227.42 (c)`) [1] |
+| 6. Nguồn | [1] *DMV Statement on Cruise LLC Suspension* · California Department of Motor Vehicles (DMV) · 24/10/2023 · https://www.dmv.ca.gov/portal/news-and-media/dmv-statement-on-cruise-llc-suspension/ <br> [2] *California DMV immediately suspends Cruise's robotaxi permit* (trích quyết định đình chỉ của DMV và tuyên bố của Cruise) · TechCrunch (Kirsten Korosec) · 24/10/2023 · https://techcrunch.com/2023/10/24/dmv-immediately-suspends-cruises-robotaxi-permit-in-california/ |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo thông cáo California DMV [1] và trích dẫn lệnh đình chỉ trên TechCrunch [2]): sau khi phanh dừng ban đầu trong sự cố 02/10/2023, xe Cruise tự động tấp lề đi tiếp khoảng `20 feet` với tốc độ lên tới `7 mph` trong khi nạn nhân đang kẹt dưới gầm; California DMV kết luận Cruise đã khai báo thiếu trung thực thông tin an toàn (`13 CCR §228.20 (b)(3)`) khi ban đầu cắt phần video di chuyển sau va chạm và đánh giá xe chưa đủ an toàn lưu thông công cộng nên đình chỉ giấy phép không người lái ngày 24/10/2023. **Nhận định của tôi:** quy trình dự phòng "tấp lề sau va chạm" được tối ưu cho va chạm nhẹ tránh ùn tắc nhưng thiếu cơ chế kiểm chứng chắc chắn gầm xe hoàn toàn trống trước khi nhả phanh, biến phản xạ tự động thành hành vi gây thương tích thứ cấp nghiêm trọng; việc thiếu minh bạch video với cơ quan quản lý còn nhân đôi thiệt hại niềm tin. **Chưa có bằng chứng:** kiến trúc nội bộ chi tiết giữa cảm biến gầm xe và logic quyết định tấp lề của Cruise không được công bố trong thông cáo DMV [1] hay TechCrunch [2], và mức thương tật y khoa cụ thể của nạn nhân cũng không nêu thành chỉ số trong hai nguồn này. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Khoảnh khắc ngay sau khi xe Cruise dừng hẳn sau va chạm ngày 02/10/2023: hệ thống xử lý hậu va chạm quyết định tự động tấp lề (`pullover maneuver`) thay vì khóa cứng xe tại chỗ và gọi cứu hộ dù người đi bộ đang kẹt dưới gầm [2] |
+| 2. Stakeholder bị ảnh hưởng | Người đi bộ bị kẹt dưới gầm xe (**không sử dụng** dịch vụ); tài xế & người đi đường chứng kiến; nhân viên cứu hộ và chính quyền thành phố San Francisco; Cruise LLC / General Motors |
+| 3. Failure mode | **Không chuyển người (Escalation failure):** sau va chạm nghiêm trọng với người đi bộ, phần mềm không khóa đứng xe để đội hỗ trợ từ xa/cứu hộ tiếp quản mà tự chạy tiếp `20 feet` (`7 mph`) [2] · **Rò/thiếu minh bạch báo cáo an toàn (về mặt quản trị vận hành):** ban đầu không cung cấp đủ video kéo lê cho DMV ngày 03/10/2023 [1][2] |
+| 4. Layer bắt đầu lỗi | **Safety system** và **Model** (`Chưa đủ dữ liệu` về mã nguồn chi tiết. **Giả thuyết:** lớp *Safety system* thiếu luật cứng "cấm mọi chuyển động tấp lề sau va chạm có dấu hiệu liên quan người đi bộ cho tới khi con người xác minh gầm xe an toàn", kết hợp lớp *Model/nhận diện* không phát hiện được nạn nhân đang nằm dưới gầm xe [2]). |
+| 5. Harm xảy ra là gì? | **Người đi bộ:** bị xe cán và kéo lê thêm `20 feet` gây rủi ro thương tích thứ cấp nặng nề **(đã xảy ra)** [2]. **Chính quyền & cứu hộ:** bị cản trở đánh giá kịp thời rủi ro công cộng do thiếu video ban đầu **(đã xảy ra)** [1][2]. **Cruise LLC:** bị thu hồi/đình chỉ ngay lập tức quyền thử nghiệm và vận hành robotaxi không người lái tại California **(đã xảy ra)** [1][2]. |
+| 6. Harm lens | Injury (tổn hại thân thể) · Regulatory & trust loss (mất giấy phép và niềm tin xã hội) |
+| 7. Severity | **Nghiêm trọng** — Người đi bộ bị mắc kẹt dưới gầm robotaxi và bị kéo lê `20 feet` ở tốc độ `7 mph`, khiến California DMV xác định gây "nguy cơ bất hợp lý tới an toàn công cộng" và đình chỉ khẩn cấp phép không người lái [1][2]. |
+| 8. Scale | `1` nạn nhân bị kéo lê trong sự cố 02/10/2023 [2]; toàn đội xe robotaxi không người lái của Cruise tại San Francisco bị đình chỉ phép vận hành [1][2] (số lượt chuyến hay hành khách cụ thể bị ảnh hưởng trên toàn California: `Chưa đủ dữ liệu để đánh giá`). |
+| 9. Probability | `Chưa đủ dữ liệu để đánh giá` |
+| 10. Frequency | `Chưa đủ dữ liệu để đánh giá` |
+| 11. Vì sao? | Nguồn [1] và [2] cung cấp rõ mức độ hậu quả (`20 feet`, `7 mph`, đình chỉ toàn bộ phép không người lái tại San Francisco và yêu cầu cắt `50%` đội xe trước đó), đủ để chấm `Severity` và quy mô đình chỉ cục bộ; nhưng không công bố tổng số dặm hay số vụ va chạm mẫu số của đội xe Cruise để tính tỷ lệ xác suất (`Probability`) hay tần suất (`Frequency`). |
