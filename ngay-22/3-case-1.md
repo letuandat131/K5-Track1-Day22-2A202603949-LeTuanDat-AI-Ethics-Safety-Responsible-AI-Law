@@ -1,31 +1,29 @@
-# 3 · Case study 1 — <!-- Điền tên case -->
-
-> Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
+# 3 · Case study 1 — Tai nạn chết người của xe thử nghiệm tự hành Uber ATG tại Tempe, Arizona (2018)
 
 ## Brief Case
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Uber Technologies, Inc. · Advanced Technologies Group (ATG) · Hệ thống lái tự động thử nghiệm (Automated Driving System — ADS) gắn trên xe SUV Volvo XC90 đời 2017 |
+| 2. Thời gian, địa điểm / bối cảnh | Khoảng 21:58 ngày 18/03/2018 · Đường N. Mill Avenue, thành phố Tempe, bang Arizona, Mỹ · Xe đang chạy vòng thử nghiệm tự hành trên đường công cộng [1][2] |
+| 3. AI được dùng để làm gì | Hệ thống ADS dùng cảm biến lidar, radar và camera để tự điều khiển vô lăng, ga, phanh, nhận diện vật cản và dự đoán quỹ đạo trên tuyến đường thử nghiệm trong khi 1 nhân viên an toàn ngồi ghế lái giám sát [1][2] |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | Xe tự hành đâm tử vong bà Elaine Herzberg (49 tuổi) đang dắt xe đạp băng qua đường ngoài vạch kẻ dành cho người đi bộ. Phần mềm ADS phát hiện người đi bộ từ trước nhưng liên tục thay đổi phân loại (vật thể lạ, ô tô, xe đạp) dẫn đến xóa lịch sử theo dõi quỹ đạo, đồng thời tắt hệ thống phanh khẩn cấp tự động (AEB) của Volvo và thiết kế trì hoãn phanh khẩn cấp để tránh "phanh nhầm"; nhân viên an toàn bị phân tâm nhìn điện thoại riêng trong xe [1][2] |
+| 5. Số liệu có nguồn | **1** người đi bộ (49 tuổi) tử vong tại chỗ [1][2]; xe đã chạy tự hành khoảng **19 phút** với tốc độ tiếp cận **45 mph** (~72 km/h) [1][2]; ADS phát hiện nạn nhân **5.6 giây** trước khi va chạm nhưng liên tục đổi phân loại [1][2]; tới **1.2 giây** trước va chạm hệ thống mới xác định sắp đâm nhưng tính năng triệt tiêu hành động khiến phanh không kích hoạt [1]; tài xế an toàn chỉ ngẩng nhìn lên đường khoảng **1 giây** và đánh lái **0.02 giây** trước va chạm ở tốc độ **39 mph** (~63 km/h) [1][2] |
+| 6. Nguồn | [1] *Collision Between Vehicle Controlled by Developmental Automated Driving System and Pedestrian, Tempe, Arizona, March 18, 2018 (Highway Accident Report NTSB/HAR-19/03)* · National Transportation Safety Board (NTSB) · 19/11/2019 (bản hiệu đính 26/06/2020) · https://www.ntsb.gov/investigations/accidentreports/reports/har1903.pdf <br> [2] *HWY18MH010 Investigation Summary* · NTSB · truy cập 08/12/2026 · https://www.ntsb.gov/investigations/Pages/HWY18MH010.aspx |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận** (theo NTSB [1][2]): ADS phát hiện nạn nhân trước `5.6` giây ở tốc độ `45 mph` nhưng không phân loại ổn định thành người đi bộ; thiết kế ADS tự tắt chức năng phanh khẩn cấp AEB nguyên bản của Volvo và dựa hoàn toàn vào tài xế; tài xế phân tâm nhìn điện thoại tới sát `1` giây cuối mới nhìn đường và đánh lái ở `0.02` giây trước va chạm (`39 mph`); NTSB kết luận nguyên nhân trực tiếp là tài xế thiếu tập trung kết hợp văn hóa an toàn yếu kém của Uber ATG và thiếu giám sát thử nghiệm từ bang Arizona. **Nhận định của tôi:** việc giao toàn bộ trách nhiệm cứu nguy cho 1 tài xế đơn lẻ trong khi vô hiệu hóa tầng phanh tự động dự phòng (AEB) đã đặt con người vào bẫy "chủ quan vì tự động hóa" (automation complacency) trên ca chạy dài đơn điệu. **Chưa có bằng chứng:** tỷ lệ lỗi phân loại tương tự trên toàn bộ quãng đường thử nghiệm trước ngày 18/03/2018 của đội xe Uber ATG không được công bố thành tỷ lệ phần trăm tổng hợp trong phần tóm tắt điều tra [2]. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Trong `5.6` giây cuối khi xe chạy `45 mph` tiến gần người đi bộ đẩy xe đạp qua đường tối, ADS đổi phân loại liên tục và không kích hoạt phanh khẩn cấp, đẩy toàn bộ quyết định tránh tai nạn sang người lái đang nhìn điện thoại [1][2] |
+| 2. Stakeholder bị ảnh hưởng | Người đi bộ trên đường (người **không sử dụng** sản phẩm); nhân viên an toàn ngồi ghế lái; Uber ATG / đội ngũ kỹ sư; cơ quan quản lý giao thông bang Arizona |
+| 3. Failure mode | **Tin AI quá mức (Over reliance):** tài xế an toàn chủ quan, phân tâm nhìn điện thoại suốt chuyến thử kéo dài 19 phút (`automation complacency`) [1][2] · **Không chuyển người / phản ứng khẩn cấp thất bại (Escalation failure):** hệ thống biết va chạm sắp xảy ra trước `1.2` giây nhưng cố tình triệt tiêu phanh khẩn cấp và không phát cảnh báo kịp thời buộc tài xế phản ứng [1][2] |
+| 4. Layer bắt đầu lỗi | **Safety system** và **Model** (có căn cứ trực tiếp từ NTSB [1][2]): ở lớp *Model*, bộ nhận diện/theo dõi liên tục đổi nhãn (`unknown → vehicle → bicycle`) làm mất quỹ đạo dự đoán; ở lớp *Safety system*, Uber ATG cố ý vô hiệu hóa AEB gốc của Volvo và bật cơ chế trì hoãn hành động khi chạy thử. Phần chi tiết tham số nội bộ của bộ phân loại thuộc lớp *Model* không công bố mã nguồn nên chi tiết kỹ thuật sâu là giả thuyết từ mô tả của NTSB. |
+| 5. Harm xảy ra là gì? | **Người đi bộ (Elaine Herzberg):** tử vong do va chạm ở tốc độ `39 mph` **(đã xảy ra)** [1][2]. **Tài xế an toàn:** sang chấn tâm lý và trách nhiệm pháp lý do thiếu giám sát **(đã xảy ra / nguy cơ truy cứu)**. **Uber ATG & cộng đồng:** dừng thử nghiệm tự hành tại Arizona, tổn hại uy tín và làm suy giảm niềm tin công chúng đối với xe tự hành **(đã xảy ra)** [1]. |
+| 6. Harm lens | Injury (tổn hại thân thể / tử vong) · Reputational & regulatory loss (mất uy tín và đình chỉ thử nghiệm) |
+| 7. Severity | **Nghiêm trọng** — Hậu quả trực tiếp dẫn đến `1` ca tử vong người đi bộ tại hiện trường theo báo cáo tai nạn NTSB/HAR-19/03 [1][2]. |
+| 8. Scale | `1` người tử vong trực tiếp và `1` tài xế an toàn liên quan trực tiếp trong vụ tai nạn ngày 18/03/2018 [1][2]; phạm vi rộng hơn về số người bị đặt vào rủi ro trên toàn đợt thử nghiệm tại Arizona: `Chưa đủ dữ liệu để đánh giá` |
+| 9. Probability | `Chưa đủ dữ liệu để đánh giá` |
+| 10. Frequency | `Chưa đủ dữ liệu để đánh giá` |
+| 11. Vì sao? | Nguồn NTSB [1][2] điều tra chi tiết duy nhất 1 sự cố tai nạn chết người ngày 18/03/2018 (đủ căn cứ chấm `Severity = Nghiêm trọng` và `Scale = 1` nạn nhân tử vong), nhưng không cung cấp tổng số giờ/dặm chạy thử không xảy ra sự cố hay số lần hệ thống gặp tình huống tương tự để tính xác suất (`Probability`) hay tần suất (`Frequency`). |
